@@ -5,7 +5,7 @@ MainProcedure.exe がメインのプログラムになります．MainProcedure.
 ## config.xml ファイルの中身
 ルート要素はElectricPowerになります．名前空間は特に考慮していません．その下にTasks要素があり，その下に各タスク(プラグインに対応？)を記述していきます．
 
-各タスクの要素名は，プラグインのクラス名に対応しています(名前空間の冒頭のHirosakiUniversity.Aldente.ElectricPowerは省略)．Dll属性でdllの名前を与えます．
+各タスクの要素名は，プラグインのクラス名に対応しています(名前空間の冒頭のHirosakiUniversity.Aldente.ElectricPowerBrother.は省略)．Dll属性でdllの名前を与えます．
 
 その下には，1つ以上のConfig要素が含まれます．Config要素には，プラグインの設定が記述されます．Interval属性は全てのプラグインに共通ですが，それ以外の属性／要素は各プラグインの説明を参照して下さい．
 
