@@ -30,3 +30,11 @@ MainProcedure.exe がメインのプログラムになります．MainProcedure.
         </TenkiChecker.AmedasTemperatureWatcher>
       </Tasks>
     </ElectircPower>
+
+
+## データベース
+
+少しずつMySQL対応を進めています(0.4.0時点)。現在の仕様は以下のようになっています。
+
+* MainProcedureの.exe.configには、SQLiteのファイル名と、MySQLのプロファイル(サーバアドレスやユーザ名など)を記述できるようになっている。
+* 各タスクの名前がMySQLを含んでいれば、MySQLのデータベースを使用する。そうでなければSQLiteを使用する。
