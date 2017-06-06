@@ -3,7 +3,18 @@
 MainProcedure.exe がメインのプログラムになります．MainProcedure.exeと同じディレクトリに config.xml というXMLを置いて下さい．また，各タスクに必要なdllは，MainProcedure.exe と同じディレクトリに plugins ディレクトリを用意して，その中に格納して下さい．
 
 ## config.xml ファイルの中身
-ルート要素はElectricPowerになります．名前空間は特に考慮していません．その下にTasks要素があり，その下に各タスク(プラグインに対応？)を記述していきます．
+ルート要素はElectricPowerになります．名前空間は特に考慮していません．その下にTasks要素とValues要素があります。中身は空であっても、それぞれの要素が存在しないとNullReferenceExceptionで落ちるはずです(0.4.0現在)。
+
+### Values要素
+ヘルパなどに与える変数を設定します。たとえば、gnuplotのバイナリへのパスを与えるのに使っています(というか、そのために設けた仕様だったかもしれない)。記述は以下のようになります。
+
+    <Values>
+      <Helpers.Gnuplot BinaryPath="～\bin\gnuplot.exe" />
+    </Values>
+
+### Tasks要素
+
+この中に各タスク(プラグインに対応？)を記述していきます．
 
 各タスクの要素名は，プラグインのクラス名に対応しています(名前空間の冒頭のHirosakiUniversity.Aldente.ElectricPowerBrother.は省略)．Dll属性でdllの名前を与えます．
 
@@ -19,4 +30,3 @@ MainProcedure.exe がメインのプログラムになります．MainProcedure.
         </TenkiChecker.AmedasTemperatureWatcher>
       </Tasks>
     </ElectircPower>
-
